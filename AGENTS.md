@@ -1,0 +1,9 @@
+# Project instructions
+
+Maintain a one-page portfolio for Nurali Zharylgassyn. Static HTML/CSS/classic JavaScript only. No build, frameworks, ES modules, fetch, XHR, extra dependencies or absolute asset paths. Vite serves the root with `npm run dev`; `npm install` is optional for preview. Direct file opening must work.
+
+Keep full English text in index.html, identical translation keys in js/translations.js (window.I18N), behavior in js/main.js, styling in css/styles.css, assets in assets/img and assignment records in docs/. Use semantic markup, reusable styles, visible focus, 44px controls and reduced-motion support. No debug logs, secrets, tracking or fabricated results.
+
+Exact name: Nurali Zharylgassyn / Нурали Жарылгасын / Нурали Жарылгасын. University: Kazakh-British Technical University (KBTU) / Казахстанско-Британский технический университет (КБТУ) / Қазақстан-Британ техникалық университеті (ҚБТУ), with correct grammatical cases. Cursor is employment as Programming Instructor in July–September 2026, teaching Python and C++; never describe it as education. Preserve approved content; never invent locations, courses, achievements, project links or responsibilities. No private details. Only Google Fonts is permitted as an external resource. GitHub profile and two email links appear only in Contact.
+
+Sidebar contains only large portrait, full name, status and three language buttons, in that order. Maintain all nine sections, sticky one-row navigation, active highlight, responsive layout and photo fallback. Keep the supplied portrait bytes intact. Future changes must preserve matching language keys, translated metadata and labels, English without JS, storage failure handling, anchor targets and no page overflow. Update documentation when requirements change; leave actual test fields blank until a tester records evidence.
